@@ -10,7 +10,7 @@ Sou um profissional **SRE|DevOps** focado em tecnologia e inovação, com o obje
 - ☁️ Trabalho com **AWS** e **Google Cloud**
 - 📈 Foco em **monitoramento**, **logging** e **observabilidade**
 - 🛠️ Ferramentas atuais: **Helm** **Docker**, **Kubernetes**, **Terraform**, **Terragrunt**, **Prometheus**, **Grafana**, **Github Actions**, **ArgoCD**
-- 💻 Programação com **Bash**, **Go**, **Yaml**, **Gotmpl**
+- 💻 Programação com **Bash**, **Go**, **Yaml**, **Gotmpl**, **Python**
 - 🗣️ Sempre aberto para aprender novas ferramentas e melhorar processos de operação
 
 ## 📈 Estatísticas de Contribuição
