@@ -1,29 +1,29 @@
-# Olá, sou o [Pedro Coelho](https://github.com/pedrow-coelho) 👋
+# Hello, I'm [Pedro Coelho](https://github.com/pedrow-coelho) 👋
 
-Sou um profissional **SRE|DevOps** focado em tecnologia e inovação, com o objetivo de otimizar processos e alcançar resultados eficientes. Trabalho de maneira organizada para enfrentar desafios, sempre buscando soluções práticas que contribuam para o sucesso da equipe e da organização.
+I'm a **SRE | DevOps** professional focused on technology and innovation, aiming to optimize processes and achieve efficient results. I work in an organized manner to tackle challenges, always seeking practical solutions that contribute to the success of the team and the organization.
 
-"Melhorar o trabalho diário é ainda mais importante do que fazer o trabalho diário."
+"Improving the daily work is even more important than doing the daily work."
 — **Gene Kim**, The Phoenix Project
 
-## 🚀 Sobre mim:
-- 🔧 Experiência em automação de infraestrutura e pipelines de CI/CD
-- ☁️ Trabalho com **AWS** e **Google Cloud**
-- 📈 Foco em **monitoramento**, **logging** e **observabilidade**
-- 🛠️ Ferramentas atuais: **Helm** **Docker**, **Kubernetes**, **Terraform**, **Terragrunt**, **Prometheus**, **Grafana**, **Github Actions**, **ArgoCD**
-- 💻 Programação com **Bash**, **Go**, **Yaml**, **Gotmpl**, **Python**
-- 🗣️ Sempre aberto para aprender novas ferramentas e melhorar processos de operação
+## 🚀 About me:
+- 🔧 Experience in infrastructure automation and CI/CD pipelines
+- ☁️ Working with **AWS** and **Google Cloud**
+- 📈 Focused on **monitoring**, **logging**, and **observability**
+- 🛠️ Current tools: **Helm**, **Docker**, **Kubernetes**, **Terraform**, **Terragrunt**, **Prometheus**, **Grafana**, **Github Actions**, **ArgoCD**
+- 💻 Programming with **Bash**, **Go**, **Yaml**, **Gotmpl**, **Python**
+- 🗣️ Always open to learning new tools and improving operational processes
 
-## 📈 Estatísticas de Contribuição
+## 📈 Contribution Statistics
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=pedrow-coelho&show_icons=true&count_private=true&hide=prs&hide_title=true&theme=dark)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=pedrow-coelho&layout=compact&theme=dark)
 
-## 📫 Como chegar até mim:
+## 📫 Get in touch:
 
 - 💬 [LinkedIn](https://www.linkedin.com/in/pedro-coelho20/)
-- ✉️ pedrolucasbcsilva@gmail.com
+- ✉️ pedro.coelho.sre@gmail.com
 
-### 🔗 Meus repositórios
+### 🔗 My repositories
 
-- [Repositório de Automação com Terraform](https://github.com/seunome/terraform)
-- [Repositório de Monitoramento com Prometheus](https://github.com/seunome/prometheus)
-- [Repositório de Scripts e Ferramentas de SRE](https://github.com/seunome/sre-tools)
+- [Terraform Automation Repository](https://github.com/seunome/terraform)
+- [Prometheus Monitoring Repository](https://github.com/seunome/prometheus)
+- [SRE Scripts and Tools Repository](https://github.com/seunome/sre-tools)
